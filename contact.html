@@ -1,0 +1,56 @@
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="weekly schedule">
+    <meta name="author" content="Samra Jafarli">
+    <title>Weekly Schedule- My Website</title>
+    <link type="image/png" sizes="16x16" rel="icon" href="https://img.icons8.com/nolan/64/internet.png" alt="internet"/>
+    
+</head>
+
+<body>
+    <nav>
+        <a href="home.html">Home</a> 
+        <a href="education.html">Education</a> 
+        <a href="schedule.html">Schedule</a> 
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <h1>Contact Me:</h1>
+
+        <form action="mailto:sjafarli17864@ada.edu.az" method="POST" enctype="text/plain" accept-charset="utf-8">
+       
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="subject">Subject:</label><br>
+        <input type="text" id="subject" name="subject"><br><br>
+
+        
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other<br><br>
+
+        
+        <label>Interests:</label><br>
+        <input type="checkbox" name="interest" value="Coding"> Coding
+        <input type="checkbox" name="interest" value="Photography"> Photography
+        <input type="checkbox" name="interest" value="Video Editing"> Video Editing<br><br>
+
+        
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="5" cols="40"
+            placeholder="Write your message here..."></textarea><br><br>
+
+        
+        <input type="submit" value="Submit">
+        <input type="reset" value="Clear">
+    </form>
+</body>
+
+</html>
