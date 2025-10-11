@@ -1,0 +1,50 @@
+*{
+    background-color:bisque;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    width: 90%;
+  margin: 0 auto;
+}
+img{
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  margin:0 auto;
+  display: block;
+  float:right;
+}
+
+img:hover {
+  width: 220px;
+  height: 220px;
+  opacity:0.8;
+  
+}
+
+table, th, td {
+  border: 1px solid palevioletred;
+}
+
+ul {list-style-type: square;}
+
+input[type=text],
+input[type="email"],
+textarea, input[type=submit]{
+  border-color:palevioletred;
+
+
+}
+p.Intro::first-letter {
+  color:palevioletred;
+  font-size: xx-large;
+}
+.name {
+  font-family: "Sofia", sans-serif;
+}
+
+table{
+  display:grid;
+  background-color: palevioletred;
+  display: flex;
+  
+}
+
